@@ -1,7 +1,7 @@
 const passwordBox = document.getElementById("password");
 // const generateBtn = document.getElementById("generate");
 // const copyBtn = document.querySelector(".display img");
-const lenght =12;
+const lenght = 12;
 
 const upperCase = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 const lowerCase = "abcdefghijklmnopqrstuvwxyz";
